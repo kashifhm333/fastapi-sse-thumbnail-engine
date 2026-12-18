@@ -1,0 +1,94 @@
+# ==========================================
+# Secrets, Keys & Environment Variables
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+credentials.json
+
+# ==========================================
+# Python / FastAPI Backend
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+backend/.venv/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing, coverage & type-checking
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Database (SQLite / Local DBs)
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# ==========================================
+# Node.js / React / Vite Frontend
+# ==========================================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+*.local
+
+# Logs & caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun.lockb
+.eslintcache
+.vite/
+
+# ==========================================
+# Docker & Local Uploads / Generated Assets
+# ==========================================
+docker-compose.override.yml
+uploads/
+tmp/
+temp/
+*.tmp
+
+# ==========================================
+# IDE, OS & Misc
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.log
